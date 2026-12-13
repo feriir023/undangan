@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e9">
+  <meta name="description" content="Undangan pernikahan Tata & Feri">
+  <meta property="og:title" content="The Wedding of Tata & Feri">
+  <meta property="og:description" content="Dengan penuh kebahagiaan, kami mengundang Anda.">
+  <meta property="og:image" content="assets/cover.jpg">
+  <title>The Wedding of Tata &amp; Feri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cover" id="cover">
+    <div class="cover-shade"></div>
+    <div class="cover-content">
+      <p class="eyebrow">THE WEDDING OF</p>
+      <h1>Tata <span>&amp;</span> Feri</h1>
+      <p class="small">Kepada, Yth:</p>
+      <h2 id="guest-cover">Tamu Undangan</h2>
+      <button class="primary" id="open-invitation">BUKA UNDANGAN</button>
+    </div>
+  </div>
+
+  <main id="invitation" class="hidden">
+    <section class="hero section">
+      <p class="eyebrow">THE WEDDING OF</p>
+      <h1>Tata <span>&amp;</span> Feri</h1>
+      <p class="date">Senin, 21 Desember 2026</p>
+      <div class="countdown" aria-label="Hitung mundur">
+        <div><strong id="days">0</strong><span>Hari</span></div>
+        <div><strong id="hours">0</strong><span>Jam</span></div>
+        <div><strong id="minutes">0</strong><span>Menit</span></div>
+        <div><strong id="seconds">0</strong><span>Detik</span></div>
+      </div>
+      <p class="intro">Assalamualaikum Wr. Wb.<br>Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i serta kerabat sekalian untuk menghadiri acara pernikahan kami.</p>
+    </section>
+
+    <section class="couple section">
+      <p class="eyebrow">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+      <h2>Mempelai</h2>
+      <div class="people">
+        <article class="person">
+          <img src="assets/tata.jpg" alt="Foto Agita Fitriyana" onerror="this.src='assets/placeholder.svg'">
+          <h3>Agita Fitriyana</h3>
+          <p>Putri Bapak Rohadi &amp; Ibu Almarhumah Poniyem</p>
+        </article>
+        <div class="ampersand">&amp;</div>
+        <article class="person">
+          <img src="assets/feri.jpg" alt="Foto Feri Irawan" onerror="this.src='assets/placeholder.svg'">
+          <h3>Feri Irawan</h3>
+          <p>Putra Bapak Slamet Sugiono &amp; Ibu Susin</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="events section">
+      <p class="eyebrow">SAVE THE DATE</p>
+      <h2>Waktu &amp; Tempat</h2>
+      <div class="event-grid">
+        <article class="event-card">
+          <h3>Akad Nikah</h3><p class="weekday">Senin</p><p class="big-day">21</p>
+          <p>Desember 2026</p><p>Pukul 08.00 WIB</p>
+          <p class="location">Dukuh Ponggok, RT 001/RW 006, Desa Timbang.</p>
+          <a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Dukuh+Ponggok+RT+001+RW+006+Desa+Timbang">LIHAT LOKASI</a>
+        </article>
+        <article class="event-card">
+          <h3>Acara Resepsi</h3><p class="weekday">Senin</p><p class="big-day">21</p>
+          <p>Desember 2026</p><p>Pukul 09.00 WIB – Selesai</p>
+          <p class="location">Dukuh Ponggok, RT 001/RW 006, Desa Timbang.</p>
+          <a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Dukuh+Ponggok+RT+001+RW+006+Desa+Timbang">LIHAT LOKASI</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section">
+      <p class="eyebrow">OUR MOMENTS</p><h2>Wedding Gallery</h2>
+      <div class="gallery-grid">
+        <img src="assets/gallery/foto-1.jpg" alt="Galeri foto 1" onerror="this.src='assets/placeholder.svg'">
+        <img src="assets/gallery/foto-2.jpg" alt="Galeri foto 2" onerror="this.src='assets/placeholder.svg'">
+        <img src="assets/gallery/foto-3.jpg" alt="Galeri foto 3" onerror="this.src='assets/placeholder.svg'">
+        <img src="assets/gallery/foto-4.jpg" alt="Galeri foto 4" onerror="this.src='assets/placeholder.svg'">
+      </div>
+    </section>
+
+    <section class="rsvp section">
+      <p class="eyebrow">KINDLY RSVP</p><h2>RSVP</h2>
+      <p>Harap isi konfirmasi kehadiran dan buku tamu.</p>
+      <form id="rsvp-form">
+        <label>Nama<input id="rsvp-name" required minlength="2" placeholder="Nama lengkap"></label>
+        <label>Konfirmasi kehadiran
+          <select id="attendance" required><option value="">Silakan pilih</option><option>Hadir</option><option>Belum dapat hadir</option></select>
+        </label>
+        <label>Ucapan dan doa<textarea id="message" rows="3" placeholder="Tuliskan ucapan..."></textarea></label>
+        <button class="primary" type="submit">KIRIM UCAPAN</button>
+      </form>
+      <p class="note" id="rsvp-note">Catatan: formulir ini perlu dihubungkan ke layanan penyimpanan (misalnya Google Forms atau database) agar ucapan tersimpan dan dapat dilihat semua tamu.</p>
+    </section>
+
+    <section class="gift section">
+      <p class="eyebrow">WEDDING GIFT</p><h2>Kirim Gift</h2>
+      <p>Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika memberi adalah ungkapan tanda kasih Anda, Anda dapat memberi gift.</p>
+      <p class="note">Detail rekening atau alamat gift dapat ditambahkan sendiri di bagian ini.</p>
+    </section>
+
+    <footer class="section">
+      <h2>Tata &amp; Feri</h2><p>Senin, 21 Desember 2026</p>
+      <p>Atas kehadiran dan doa restunya kami ucapkan terima kasih.</p>
+      <p class="eyebrow">WITH LOVE ♥</p>
+    </footer>
+  </main>
+  <audio id="bg-music" src="assets/music.mp3" loop></audio>
+  <button id="music-toggle" class="music-toggle hidden" aria-label="Putar atau jeda musik">♫</button>
+  <script src="script.js"></script>
+</body>
+</html>
